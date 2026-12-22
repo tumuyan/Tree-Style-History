@@ -36,3 +36,4 @@ junit.xml
 junit-e2e.xml
 test-results/
 .Trash-0/
+.extension-js/

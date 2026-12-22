@@ -76,5 +76,10 @@
         },
         "description": "__MSG_OpenBookMark__"
     }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tree-style-history@tumuyan.github.io"
+    }
   }
 }
